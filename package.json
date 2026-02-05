@@ -1,0 +1,29 @@
+{
+  "name": "aihunger",
+  "version": "1.0.0",
+  "description": "A fun debate arena web application where you can add AI bots with different personalities and watch them debate on any topic you choose!",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Abhishekgit01/AI-Hunger-game.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Abhishekgit01/AI-Hunger-game/issues"
+  },
+  "homepage": "https://github.com/Abhishekgit01/AI-Hunger-game#readme",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "openai": "^6.17.0"
+  }
+}
